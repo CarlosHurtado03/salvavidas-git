@@ -2,5 +2,6 @@ CAFÉ DEL SENA - MENÚ
 
 Tinto ............ $2.000
 Café con leche ... $3.500
+torta ..... $6.0000
 ERROR: precio en cero
 Pandebono ........ $0
